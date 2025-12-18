@@ -10,7 +10,7 @@
 body {
   background-color: var(--bg-dark);
   color: var(--text-main);
-  font-family: 'Space Mono', monospace; /* Pro-tip: Use this font for a "coder" look */
+  font-family: 'Space Mono', monospace; 
   margin: 0;
   display: flex;
   justify-content: center;
@@ -21,7 +21,7 @@ body {
 
 .header h1 { font-size: 26px; margin-bottom: 35px; }
 
-/* Search Section */
+
 .search-bar {
   background-color: var(--card-dark);
   padding: 10px 10px 10px 20px;
@@ -59,7 +59,7 @@ input::placeholder { color: var(--text-muted); font-size: 14px; }
 
 .search-btn:hover { opacity: 0.8; }
 
-/* Profile Card */
+
 .profile-card {
   background-color: var(--card-dark);
   padding: 40px;
@@ -78,7 +78,6 @@ input::placeholder { color: var(--text-muted); font-size: 14px; }
 
 .bio { color: var(--text-muted); line-height: 25px; margin-bottom: 30px; font-size: 15px; }
 
-/* Stats */
 .stats-box {
   background-color: var(--bg-dark);
   border-radius: 10px;
@@ -91,7 +90,7 @@ input::placeholder { color: var(--text-muted); font-size: 14px; }
 .stat span { font-size: 13px; color: var(--text-muted); display: block; margin-bottom: 5px; }
 .stat strong { font-size: 22px; }
 
-/* Links */
+
 .info-links { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .info-item { display: flex; align-items: center; gap: 15px; font-size: 15px; color: var(--text-main); }
 .info-item.disabled { opacity: 0.5; }
@@ -100,7 +99,7 @@ input::placeholder { color: var(--text-muted); font-size: 14px; }
 
 .error-card { background: #f87171; color: white; padding: 10px; border-radius: 8px; text-align: center; margin-bottom: 15px; }
 
-/* Mobile Adjustments */
+
 @media (max-width: 600px) {
   .profile-top { gap: 20px; }
   .avatar { width: 70px; height: 70px; }
